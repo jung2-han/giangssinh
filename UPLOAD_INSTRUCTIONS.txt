@@ -1,0 +1,112 @@
+HUONG DAN UP FILE BANG KÉO THA
+
+Neu ban muon up bang keo tha file tren GitHub, hay lam theo cac buoc sau:
+
+BUOC 1: TAO REPOSITORY TREN GITHUB
+1. Vao https://github.com va dang nhap
+2. Click dau + o goc phai tren cung
+3. Chon "New repository"
+4. Dat ten: gsinhvoiu (hoac ten khac)
+5. Chon "Public"
+6. Khong chon "Initialize with README"
+7. Click "Create repository"
+
+BUOC 2: UP FILE HTML VA TAI LIEU
+1. Vao repository vua tao
+2. Click "Add file" -> "Upload files"
+3. Keo tha (hoac click) cac file sau:
+   - christmas.html
+   - README.md
+   - DEPLOY_GUIDE.md
+   - LICENSE
+   - .gitignore
+
+4. Vao cuoi trang, click "Commit changes"
+
+BUOC 3: TAO FOLDERS VA UP MEDIA
+1. Trong repository, click "Add file" -> "Create new file"
+2. Ghi: images/placeholder.txt
+3. Viet noi dung: "This folder contains images"
+4. Click "Commit new file"
+
+BUOC 4: UP ANH
+1. Vao repository
+2. Click "images" folder
+3. Click "Add file" -> "Upload files"
+4. Keo tha cac file anh:
+   - 1.jpg
+   - 2.jpg
+   - 3.jpg
+   - 4.jpg
+   - anh01.jpg
+5. Click "Commit changes"
+
+BUOC 5: TAO FOLDER MEDIA VA UP VIDEO
+1. Vao repository
+2. Click "Add file" -> "Create new file"
+3. Ghi: media/placeholder.txt
+4. Viet noi dung: "This folder contains videos"
+5. Click "Commit new file"
+
+6. Click "media" folder
+7. Click "Add file" -> "Upload files"
+8. Keo tha cac file video:
+   - vo-iu.mp4
+   - vo-iu2.mp4
+   - vo-iu3.mp4
+   - vo-iu4.mp4
+9. Click "Commit changes"
+
+BUOC 6: TAO FOLDER AUDIO VA UP NHAC
+1. Vao repository
+2. Click "Add file" -> "Create new file"
+3. Ghi: audio/placeholder.txt
+4. Viet noi dung: "This folder contains audio files"
+5. Click "Commit new file"
+
+6. Click "audio" folder
+7. Click "Add file" -> "Upload files"
+8. Keo tha cac file nhac:
+   - nhacnen.mp3
+   - nhacnen2.mp3
+9. Click "Commit changes"
+
+BUOC 7: KIEM TRA LAN CUOI
+1. Vao repository
+2. Kiem tra cac folder: images, media, audio da co
+3. Kiem tra file christmas.html co trong root
+4. Xong!
+
+CAU TRUC HOAN CHINH:
+gsinhvoiu/
+├── christmas.html
+├── README.md
+├── DEPLOY_GUIDE.md
+├── LICENSE
+├── .gitignore
+├── images/
+│   ├── 1.jpg
+│   ├── 2.jpg
+│   ├── 3.jpg
+│   ├── 4.jpg
+│   └── anh01.jpg
+├── media/
+│   ├── vo-iu.mp4
+│   ├── vo-iu2.mp4
+│   ├── vo-iu3.mp4
+│   └── vo-iu4.mp4
+└── audio/
+    ├── nhacnen.mp3
+    └── nhacnen2.mp3
+
+GHI CHU QUAN TRONG:
+- GitHub cho phep up file toi 100MB
+- Video co the lon - chia nho neu can
+- Cac file anh, video se duoc xu ly phu hop
+
+Sau khi up xong, ban co the:
+1. Xem website: Vao repository, click file christmas.html
+2. Chia se link: Lan dau tien se la https://github.com/username/gsinhvoiu/blob/main/christmas.html
+3. Hay settings -> Pages de deploy len GitHub Pages (URL dep hon)
+
+XONG! Web cua ban da san sang tren GitHub!
